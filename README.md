@@ -17,3 +17,5 @@ GitHub Pages serves the root of `main`. Push changes to publish. The site includ
 All brand assets, cat renders and landscapes belong to Eduardo Luis de Medeiros. Cat portraits were rendered from the actual Gattu SceneKit models. The desktop scene on the home page is an illustrative website composition, not an app screenshot.
 
 © 2026 Eduardo Luis de Medeiros. All rights reserved.
+
+The landscape preview uses JPEG exports of the current app backgrounds in `Gattu/Wallpapers`: café, forest, fjord, canal and Tokyo.
