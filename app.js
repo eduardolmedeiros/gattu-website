@@ -45,13 +45,13 @@ const supportTranslations = {
     "formNotice": "Cloudflare verifies submissions and delivers your message to our support inbox.",
     "formPrivacyLink": "Privacy policy",
     "formSend": "Send message",
-    "formNoScript": "JavaScript is required for this form. You can also contact us by email.",
+    "formNoScript": "JavaScript is required for this form.",
     "formVerify": "Please complete the verification first.",
     "formSending": "Sending…",
     "formSent": "Message sent. Thank you!",
-    "formFailed": "Could not send your message. Please try again or email us directly.",
+    "formFailed": "Could not send your message. Please try again later.",
     "formRate": "Too many requests. Please try again in a minute.",
-    "formWebsitePrivacy": "The support page uses Cloudflare Turnstile for abuse prevention, which processes technical information such as IP addresses and browser signals. When you submit the support form, Cloudflare processes your name, email, category, platform and message and delivers them to our email provider. We use this information to respond to your request. You can also contact us directly by email."
+    "formWebsitePrivacy": "The support page uses Cloudflare Turnstile for abuse prevention, which processes technical information such as IP addresses and browser signals. When you submit the support form, Cloudflare processes your name, email, category, platform and message and delivers them to our email provider. We use this information to respond to your request."
   },
   "pt-BR": {
     "formName": "Nome",
@@ -69,13 +69,13 @@ const supportTranslations = {
     "formNotice": "A Cloudflare verifica os envios e entrega sua mensagem à nossa caixa de suporte.",
     "formPrivacyLink": "Política de privacidade",
     "formSend": "Enviar mensagem",
-    "formNoScript": "Este formulário requer JavaScript. Você também pode entrar em contato por e-mail.",
+    "formNoScript": "Este formulário requer JavaScript.",
     "formVerify": "Conclua a verificação primeiro.",
     "formSending": "Enviando…",
     "formSent": "Mensagem enviada. Obrigado!",
-    "formFailed": "Não foi possível enviar a mensagem. Tente novamente ou envie um e-mail diretamente.",
+    "formFailed": "Não foi possível enviar a mensagem. Tente novamente mais tarde.",
     "formRate": "Muitas solicitações. Tente novamente em um minuto.",
-    "formWebsitePrivacy": "A página de suporte usa o Cloudflare Turnstile para prevenir abusos, processando informações técnicas como endereços IP e sinais do navegador. Ao enviar o formulário, a Cloudflare processa seu nome, e-mail, categoria, plataforma e mensagem e os entrega ao nosso provedor de e-mail. Usamos esses dados para responder à sua solicitação. Você também pode entrar em contato diretamente por e-mail."
+    "formWebsitePrivacy": "A página de suporte usa o Cloudflare Turnstile para prevenir abusos, processando informações técnicas como endereços IP e sinais do navegador. Ao enviar o formulário, a Cloudflare processa seu nome, e-mail, categoria, plataforma e mensagem e os entrega ao nosso provedor de e-mail. Usamos esses dados para responder à sua solicitação."
   },
   "es": {
     "formName": "Nombre",
@@ -93,13 +93,13 @@ const supportTranslations = {
     "formNotice": "Cloudflare verifica los envíos y entrega tu mensaje a nuestro buzón de soporte.",
     "formPrivacyLink": "Política de privacidad",
     "formSend": "Enviar mensaje",
-    "formNoScript": "Este formulario requiere JavaScript. También puedes contactarnos por correo electrónico.",
+    "formNoScript": "Este formulario requiere JavaScript.",
     "formVerify": "Completa primero la verificación.",
     "formSending": "Enviando…",
     "formSent": "Mensaje enviado. ¡Gracias!",
-    "formFailed": "No se pudo enviar el mensaje. Inténtalo de nuevo o escríbenos directamente.",
+    "formFailed": "No se pudo enviar el mensaje. Inténtalo de nuevo más tarde.",
     "formRate": "Demasiadas solicitudes. Inténtalo de nuevo en un minuto.",
-    "formWebsitePrivacy": "La página de soporte utiliza Cloudflare Turnstile para prevenir abusos, procesando información técnica como direcciones IP y señales del navegador. Al enviar el formulario, Cloudflare procesa tu nombre, correo electrónico, categoría, plataforma y mensaje y los entrega a nuestro proveedor de correo. Usamos estos datos para responder a tu solicitud. También puedes contactarnos directamente por correo."
+    "formWebsitePrivacy": "La página de soporte utiliza Cloudflare Turnstile para prevenir abusos, procesando información técnica como direcciones IP y señales del navegador. Al enviar el formulario, Cloudflare procesa tu nombre, correo electrónico, categoría, plataforma y mensaje y los entrega a nuestro proveedor de correo. Usamos estos datos para responder a tu solicitud."
   },
   "fr": {
     "formName": "Nom",
@@ -117,13 +117,13 @@ const supportTranslations = {
     "formNotice": "Cloudflare vérifie les envois et transmet votre message à notre boîte d’assistance.",
     "formPrivacyLink": "Politique de confidentialité",
     "formSend": "Envoyer le message",
-    "formNoScript": "Ce formulaire nécessite JavaScript. Vous pouvez aussi nous contacter par e-mail.",
+    "formNoScript": "Ce formulaire nécessite JavaScript.",
     "formVerify": "Veuillez d’abord terminer la vérification.",
     "formSending": "Envoi…",
     "formSent": "Message envoyé. Merci !",
-    "formFailed": "Impossible d’envoyer votre message. Réessayez ou écrivez-nous directement.",
+    "formFailed": "Impossible d’envoyer votre message. Réessayez plus tard.",
     "formRate": "Trop de demandes. Réessayez dans une minute.",
-    "formWebsitePrivacy": "La page d’assistance utilise Cloudflare Turnstile pour prévenir les abus, ce qui implique le traitement d’informations techniques comme les adresses IP et les signaux du navigateur. Lorsque vous envoyez le formulaire, Cloudflare traite votre nom, votre e-mail, la catégorie, la plateforme et votre message et les transmet à notre fournisseur de messagerie. Nous utilisons ces données pour répondre à votre demande. Vous pouvez aussi nous contacter directement par e-mail."
+    "formWebsitePrivacy": "La page d’assistance utilise Cloudflare Turnstile pour prévenir les abus, ce qui implique le traitement d’informations techniques comme les adresses IP et les signaux du navigateur. Lorsque vous envoyez le formulaire, Cloudflare traite votre nom, votre e-mail, la catégorie, la plateforme et votre message et les transmet à notre fournisseur de messagerie. Nous utilisons ces données pour répondre à votre demande."
   },
   "de": {
     "formName": "Name",
@@ -141,13 +141,13 @@ const supportTranslations = {
     "formNotice": "Cloudflare prüft Einsendungen und leitet deine Nachricht an unser Support-Postfach weiter.",
     "formPrivacyLink": "Datenschutzerklärung",
     "formSend": "Nachricht senden",
-    "formNoScript": "Dieses Formular benötigt JavaScript. Du kannst uns auch per E-Mail kontaktieren.",
+    "formNoScript": "Dieses Formular benötigt JavaScript.",
     "formVerify": "Bitte schließe zuerst die Überprüfung ab.",
     "formSending": "Wird gesendet…",
     "formSent": "Nachricht gesendet. Vielen Dank!",
-    "formFailed": "Die Nachricht konnte nicht gesendet werden. Versuche es erneut oder schreibe uns direkt.",
+    "formFailed": "Die Nachricht konnte nicht gesendet werden. Versuche es später erneut.",
     "formRate": "Zu viele Anfragen. Versuche es in einer Minute erneut.",
-    "formWebsitePrivacy": "Die Supportseite nutzt Cloudflare Turnstile zur Missbrauchsprävention. Dabei werden technische Informationen wie IP-Adressen und Browsersignale verarbeitet. Beim Absenden des Formulars verarbeitet Cloudflare deinen Namen, deine E-Mail-Adresse, Kategorie, Plattform und Nachricht und übermittelt sie an unseren E-Mail-Anbieter. Wir verwenden diese Angaben zur Beantwortung deiner Anfrage. Du kannst uns auch direkt per E-Mail kontaktieren."
+    "formWebsitePrivacy": "Die Supportseite nutzt Cloudflare Turnstile zur Missbrauchsprävention. Dabei werden technische Informationen wie IP-Adressen und Browsersignale verarbeitet. Beim Absenden des Formulars verarbeitet Cloudflare deinen Namen, deine E-Mail-Adresse, Kategorie, Plattform und Nachricht und übermittelt sie an unseren E-Mail-Anbieter. Wir verwenden diese Angaben zur Beantwortung deiner Anfrage."
   },
   "nl": {
     "formName": "Naam",
@@ -165,13 +165,13 @@ const supportTranslations = {
     "formNotice": "Cloudflare controleert inzendingen en bezorgt je bericht bij onze supportmailbox.",
     "formPrivacyLink": "Privacybeleid",
     "formSend": "Bericht versturen",
-    "formNoScript": "Dit formulier vereist JavaScript. Je kunt ons ook per e-mail bereiken.",
+    "formNoScript": "Dit formulier vereist JavaScript.",
     "formVerify": "Voltooi eerst de verificatie.",
     "formSending": "Bezig met versturen…",
     "formSent": "Bericht verzonden. Bedankt!",
-    "formFailed": "Je bericht kon niet worden verzonden. Probeer het opnieuw of mail ons rechtstreeks.",
+    "formFailed": "Je bericht kon niet worden verzonden. Probeer het later opnieuw.",
     "formRate": "Te veel verzoeken. Probeer het over een minuut opnieuw.",
-    "formWebsitePrivacy": "De supportpagina gebruikt Cloudflare Turnstile om misbruik te voorkomen en verwerkt daarbij technische informatie zoals IP-adressen en browsersignalen. Wanneer je het formulier verstuurt, verwerkt Cloudflare je naam, e-mail, categorie, platform en bericht en bezorgt deze bij onze e-mailprovider. Wij gebruiken deze gegevens om je verzoek te beantwoorden. Je kunt ons ook rechtstreeks per e-mail bereiken."
+    "formWebsitePrivacy": "De supportpagina gebruikt Cloudflare Turnstile om misbruik te voorkomen en verwerkt daarbij technische informatie zoals IP-adressen en browsersignalen. Wanneer je het formulier verstuurt, verwerkt Cloudflare je naam, e-mail, categorie, platform en bericht en bezorgt deze bij onze e-mailprovider. Wij gebruiken deze gegevens om je verzoek te beantwoorden."
   }
 };
 for (const [locale, fields] of Object.entries(supportTranslations)) Object.assign(translations[locale], fields);
