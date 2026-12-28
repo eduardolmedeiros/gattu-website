@@ -10,6 +10,7 @@
 
   const maxPhotoBytes = 20 * 1024 * 1024;
   const maxPhotoEdge = 2000;
+  const maxPhotoData = 4000000; // Same limit as the support API.
   const photoInput = form.querySelector('.contact-photo input');
   const photoPreview = form.querySelector('.contact-photo-preview');
   const photoPick = form.querySelector('.contact-photo-pick');
@@ -48,8 +49,10 @@
       context.fillStyle = '#fff';
       context.fillRect(0, 0, canvas.width, canvas.height);
       context.drawImage(image, 0, 0, canvas.width, canvas.height);
-      const url = canvas.toDataURL('image/jpeg', .85);
-      if (!url.startsWith('data:image/jpeg;base64,')) throw new Error('Image encoding failed');
+      const prefix = 'data:image/jpeg;base64,';
+      const url = [.85, .7, .5, .3].reduce((found, quality) => found || (data =>
+        data.startsWith(prefix) && data.length - prefix.length <= maxPhotoData ? data : '')(canvas.toDataURL('image/jpeg', quality)), '');
+      if (!url) throw new Error('Image encoding failed');
       return { url, name: `${file.name.replace(/\.[^.]*$/, '').slice(0, 80) || 'photo'}.jpg` };
     } finally {
       URL.revokeObjectURL(source);
