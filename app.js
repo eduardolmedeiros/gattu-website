@@ -51,7 +51,15 @@ const supportTranslations = {
     "formSent": "Message sent. Thank you!",
     "formFailed": "Could not send your message. Please try again later.",
     "formRate": "Too many requests. Please try again in a minute.",
-    "formWebsitePrivacy": "The support page uses Cloudflare Turnstile for abuse prevention, which processes technical information such as IP addresses and browser signals. When you submit the support form, Cloudflare processes your name, email, category, platform and message and delivers them to our email provider. We use this information to respond to your request."
+    "formPhoto": "Photo or screenshot (optional)",
+    "formPhotoAdd": "Attach image",
+    "formPhotoChange": "Change image",
+    "formPhotoRemove": "Remove image",
+    "formPhotoHint": "Show us where the problem is. Check that the image has no private information.",
+    "formPhotoLarge": "This image is too large. Choose one up to 20 MB.",
+    "formPhotoInvalid": "Could not open this image. Try a JPEG or PNG.",
+    "formSentNoPhoto": "Message sent, but the image could not be delivered.",
+    "formWebsitePrivacy": "The support page uses Cloudflare Turnstile for abuse prevention, which processes technical information such as IP addresses and browser signals. When you submit the support form, Cloudflare processes your name, email, category, platform, message and any image you attach, and delivers them to our email provider. We use this information to respond to your request."
   },
   "pt-BR": {
     "formName": "Nome",
@@ -75,7 +83,15 @@ const supportTranslations = {
     "formSent": "Mensagem enviada. Obrigado!",
     "formFailed": "Não foi possível enviar a mensagem. Tente novamente mais tarde.",
     "formRate": "Muitas solicitações. Tente novamente em um minuto.",
-    "formWebsitePrivacy": "A página de suporte usa o Cloudflare Turnstile para prevenir abusos, processando informações técnicas como endereços IP e sinais do navegador. Ao enviar o formulário, a Cloudflare processa seu nome, e-mail, categoria, plataforma e mensagem e os entrega ao nosso provedor de e-mail. Usamos esses dados para responder à sua solicitação."
+    "formPhoto": "Foto ou captura de tela (opcional)",
+    "formPhotoAdd": "Anexar imagem",
+    "formPhotoChange": "Trocar imagem",
+    "formPhotoRemove": "Remover imagem",
+    "formPhotoHint": "Mostre onde está o problema. Confira se a imagem não tem informações privadas.",
+    "formPhotoLarge": "Esta imagem é grande demais. Escolha uma de até 20 MB.",
+    "formPhotoInvalid": "Não foi possível abrir esta imagem. Tente um JPEG ou PNG.",
+    "formSentNoPhoto": "Mensagem enviada, mas não foi possível entregar a imagem.",
+    "formWebsitePrivacy": "A página de suporte usa o Cloudflare Turnstile para prevenir abusos, processando informações técnicas como endereços IP e sinais do navegador. Ao enviar o formulário, a Cloudflare processa seu nome, e-mail, categoria, plataforma, mensagem e a imagem que você anexar, e os entrega ao nosso provedor de e-mail. Usamos esses dados para responder à sua solicitação."
   },
   "es": {
     "formName": "Nombre",
@@ -99,7 +115,15 @@ const supportTranslations = {
     "formSent": "Mensaje enviado. ¡Gracias!",
     "formFailed": "No se pudo enviar el mensaje. Inténtalo de nuevo más tarde.",
     "formRate": "Demasiadas solicitudes. Inténtalo de nuevo en un minuto.",
-    "formWebsitePrivacy": "La página de soporte utiliza Cloudflare Turnstile para prevenir abusos, procesando información técnica como direcciones IP y señales del navegador. Al enviar el formulario, Cloudflare procesa tu nombre, correo electrónico, categoría, plataforma y mensaje y los entrega a nuestro proveedor de correo. Usamos estos datos para responder a tu solicitud."
+    "formPhoto": "Foto o captura de pantalla (opcional)",
+    "formPhotoAdd": "Adjuntar imagen",
+    "formPhotoChange": "Cambiar imagen",
+    "formPhotoRemove": "Quitar imagen",
+    "formPhotoHint": "Muéstranos dónde está el problema. Comprueba que la imagen no contenga información privada.",
+    "formPhotoLarge": "Esta imagen es demasiado grande. Elige una de hasta 20 MB.",
+    "formPhotoInvalid": "No se pudo abrir esta imagen. Prueba con un JPEG o PNG.",
+    "formSentNoPhoto": "Mensaje enviado, pero no se pudo entregar la imagen.",
+    "formWebsitePrivacy": "La página de soporte utiliza Cloudflare Turnstile para prevenir abusos, procesando información técnica como direcciones IP y señales del navegador. Al enviar el formulario, Cloudflare procesa tu nombre, correo electrónico, categoría, plataforma, mensaje y la imagen que adjuntes, y los entrega a nuestro proveedor de correo. Usamos estos datos para responder a tu solicitud."
   },
   "fr": {
     "formName": "Nom",
@@ -123,7 +147,15 @@ const supportTranslations = {
     "formSent": "Message envoyé. Merci !",
     "formFailed": "Impossible d’envoyer votre message. Réessayez plus tard.",
     "formRate": "Trop de demandes. Réessayez dans une minute.",
-    "formWebsitePrivacy": "La page d’assistance utilise Cloudflare Turnstile pour prévenir les abus, ce qui implique le traitement d’informations techniques comme les adresses IP et les signaux du navigateur. Lorsque vous envoyez le formulaire, Cloudflare traite votre nom, votre e-mail, la catégorie, la plateforme et votre message et les transmet à notre fournisseur de messagerie. Nous utilisons ces données pour répondre à votre demande."
+    "formPhoto": "Photo ou capture d’écran (facultatif)",
+    "formPhotoAdd": "Joindre une image",
+    "formPhotoChange": "Changer l’image",
+    "formPhotoRemove": "Supprimer l’image",
+    "formPhotoHint": "Montrez-nous où se trouve le problème. Vérifiez que l’image ne contient aucune information privée.",
+    "formPhotoLarge": "Cette image est trop volumineuse. Choisissez-en une de 20 Mo maximum.",
+    "formPhotoInvalid": "Impossible d’ouvrir cette image. Essayez un fichier JPEG ou PNG.",
+    "formSentNoPhoto": "Message envoyé, mais l’image n’a pas pu être transmise.",
+    "formWebsitePrivacy": "La page d’assistance utilise Cloudflare Turnstile pour prévenir les abus, ce qui implique le traitement d’informations techniques comme les adresses IP et les signaux du navigateur. Lorsque vous envoyez le formulaire, Cloudflare traite votre nom, votre e-mail, la catégorie, la plateforme, votre message et l’image éventuellement jointe, et les transmet à notre fournisseur de messagerie. Nous utilisons ces données pour répondre à votre demande."
   },
   "de": {
     "formName": "Name",
@@ -147,7 +179,15 @@ const supportTranslations = {
     "formSent": "Nachricht gesendet. Vielen Dank!",
     "formFailed": "Die Nachricht konnte nicht gesendet werden. Versuche es später erneut.",
     "formRate": "Zu viele Anfragen. Versuche es in einer Minute erneut.",
-    "formWebsitePrivacy": "Die Supportseite nutzt Cloudflare Turnstile zur Missbrauchsprävention. Dabei werden technische Informationen wie IP-Adressen und Browsersignale verarbeitet. Beim Absenden des Formulars verarbeitet Cloudflare deinen Namen, deine E-Mail-Adresse, Kategorie, Plattform und Nachricht und übermittelt sie an unseren E-Mail-Anbieter. Wir verwenden diese Angaben zur Beantwortung deiner Anfrage."
+    "formPhoto": "Foto oder Screenshot (optional)",
+    "formPhotoAdd": "Bild anhängen",
+    "formPhotoChange": "Bild ändern",
+    "formPhotoRemove": "Bild entfernen",
+    "formPhotoHint": "Zeig uns, wo das Problem liegt. Achte darauf, dass das Bild keine privaten Informationen enthält.",
+    "formPhotoLarge": "Dieses Bild ist zu groß. Wähle eines mit höchstens 20 MB.",
+    "formPhotoInvalid": "Dieses Bild konnte nicht geöffnet werden. Versuche es mit JPEG oder PNG.",
+    "formSentNoPhoto": "Nachricht gesendet, aber das Bild konnte nicht übermittelt werden.",
+    "formWebsitePrivacy": "Die Supportseite nutzt Cloudflare Turnstile zur Missbrauchsprävention. Dabei werden technische Informationen wie IP-Adressen und Browsersignale verarbeitet. Beim Absenden des Formulars verarbeitet Cloudflare deinen Namen, deine E-Mail-Adresse, Kategorie, Plattform, Nachricht und ein eventuell angehängtes Bild und übermittelt sie an unseren E-Mail-Anbieter. Wir verwenden diese Angaben zur Beantwortung deiner Anfrage."
   },
   "nl": {
     "formName": "Naam",
@@ -171,7 +211,15 @@ const supportTranslations = {
     "formSent": "Bericht verzonden. Bedankt!",
     "formFailed": "Je bericht kon niet worden verzonden. Probeer het later opnieuw.",
     "formRate": "Te veel verzoeken. Probeer het over een minuut opnieuw.",
-    "formWebsitePrivacy": "De supportpagina gebruikt Cloudflare Turnstile om misbruik te voorkomen en verwerkt daarbij technische informatie zoals IP-adressen en browsersignalen. Wanneer je het formulier verstuurt, verwerkt Cloudflare je naam, e-mail, categorie, platform en bericht en bezorgt deze bij onze e-mailprovider. Wij gebruiken deze gegevens om je verzoek te beantwoorden."
+    "formPhoto": "Foto of schermafbeelding (optioneel)",
+    "formPhotoAdd": "Afbeelding toevoegen",
+    "formPhotoChange": "Afbeelding wijzigen",
+    "formPhotoRemove": "Afbeelding verwijderen",
+    "formPhotoHint": "Laat zien waar het probleem zit. Controleer of de afbeelding geen privégegevens bevat.",
+    "formPhotoLarge": "Deze afbeelding is te groot. Kies er een van maximaal 20 MB.",
+    "formPhotoInvalid": "Deze afbeelding kan niet worden geopend. Probeer een JPEG of PNG.",
+    "formSentNoPhoto": "Bericht verzonden, maar de afbeelding kon niet worden bezorgd.",
+    "formWebsitePrivacy": "De supportpagina gebruikt Cloudflare Turnstile om misbruik te voorkomen en verwerkt daarbij technische informatie zoals IP-adressen en browsersignalen. Wanneer je het formulier verstuurt, verwerkt Cloudflare je naam, e-mail, categorie, platform, bericht en een eventueel toegevoegde afbeelding en bezorgt deze bij onze e-mailprovider. Wij gebruiken deze gegevens om je verzoek te beantwoorden."
   }
 };
 for (const [locale, fields] of Object.entries(supportTranslations)) Object.assign(translations[locale], fields);
