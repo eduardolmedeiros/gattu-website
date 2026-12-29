@@ -76,6 +76,11 @@
 :root[data-theme=dark] :is(.footer p,.footer small,.coming-pill){color:#8f889c}
 :root[data-theme=dark] .contact-form{--form-surface:#1f1d26;--form-on-accent:#17161b}
 
+/* The page you are on stands out in the top menu. */
+.nav-links a[aria-current=page]{background:#ece9f2;color:#52475f;padding:8px 14px;margin:-8px -14px;border-radius:12px}
+.nav-links a[aria-current=page]:hover{color:#52475f}
+:root[data-theme=dark] .nav-links a[aria-current=page]{background:#2a2733;color:#d9d3e6}
+
 /* Readability: a slightly larger type scale. The desktop preview illustration keeps its own sizes. */
 .nav-links{font-size:15px}
 .eyebrow,.privacy-panel .eyebrow,.document .eyebrow,.feature-number{font-size:13px}
