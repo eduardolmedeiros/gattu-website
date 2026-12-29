@@ -76,3 +76,26 @@
 :root[data-theme=dark] :is(.footer p,.footer small,.coming-pill){color:#8f889c}
 :root[data-theme=dark] .contact-form{--form-surface:#1f1d26;--form-on-accent:#17161b}
 
+/* Readability: a slightly larger type scale. The desktop preview illustration keeps its own sizes. */
+.nav-links{font-size:15px}
+.eyebrow,.privacy-panel .eyebrow,.document .eyebrow,.feature-number{font-size:13px}
+.hero-copy{font-size:19px}
+.button,.text-link{font-size:15px}
+.release,.hero-details{font-size:14px}
+.section-copy{font-size:18px}
+.feature p,details p,.cat-story{font-size:16px}
+.cat-card>span:last-child,.cat-meaning,.names-note,.scenery-label,.scene-picker button{font-size:14px}
+.scene-tag,.coming-pill,.document .updated{font-size:13px}
+.privacy-panel p:not(.eyebrow){font-size:17px}
+summary{font-size:17px}
+.closing p{font-size:15px}
+.footer p,.footer small,.footer>div{font-size:13px}
+.document p,.document li{font-size:17px}
+.document .lead{font-size:20px}
+@media(max-width:540px){
+.hero-copy{font-size:17px}
+.section-copy,.section-heading .section-copy{font-size:17px}
+.faq summary{font-size:17px}
+.document .lead{font-size:18px}
+.hero-details:lang(de),.hero-details:lang(fr){font-size:13px} .scenery-frame .scene-tag{top:88px}
+}
