@@ -18,3 +18,61 @@
 .language-switch select:focus-visible{outline:3px solid #7960b3;outline-offset:4px}
 @media(max-width:800px){.nav-links{gap:17px}.nav{gap:22px}}
 @media(max-width:540px){.nav-links{display:none}.language-switch{margin-left:auto}.language-switch select{width:148px;font-size:13px}.hero:has(h1:lang(de)) h1{font-size:38px;letter-spacing:-1.9px}.note p:lang(de),.note p:lang(fr),.note p:lang(es),.note p:lang(nl){font-size:20px}.hero-details{gap:8px}.hero-details:lang(de){font-size:12px}.hero-details:lang(fr){font-size:12px}.feature h3:lang(de){font-size:21px}.scene-tag:lang(de),.scene-tag:lang(fr),.scene-tag:lang(nl){max-width:220px;text-align:left;top:77px;bottom:auto}.scenery-label:lang(de),.scenery-label:lang(fr){max-width:180px;text-align:left}.footer p:lang(de),.footer p:lang(fr){max-width:165px}.feature-quiet:lang(de){min-height:230px}}
+
+/* Light/dark theme. The toggle sits beside the language picker. */
+:root{color-scheme:light}
+.nav-end{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.theme-toggle{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#ece9f2;color:#52475f;padding:0;flex-shrink:0;transition:background .2s}
+.theme-toggle:hover{background:#e3def0}
+.theme-toggle:focus-visible{outline:3px solid #7960b3;outline-offset:4px}
+.theme-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .sun,:root[data-theme=dark] .theme-toggle .moon{display:none}
+:root[data-theme=dark] .theme-toggle .sun{display:block}
+@media(max-width:540px){.language-switch{margin-left:0}.nav-end{margin-left:auto}}
+
+:root[data-theme=dark]{color-scheme:dark;--ink:#ecebf1;--muted:#a6a2b2;--purple:#b5a4e6;--line:rgba(255,255,255,.1);--glass:rgba(34,32,42,.55);background:#17161b}
+:root[data-theme=dark] ::selection{background:#4b3f6e}
+:root[data-theme=dark] :is(.brand img,.closing>img){filter:invert(.93)}
+:root[data-theme=dark] .glass{border-color:rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 8px 36px rgba(0,0,0,.25)}
+:root[data-theme=dark] .nav{background:rgba(30,28,37,.72)}
+:root[data-theme=dark] .skip{background:#26232e}
+:root[data-theme=dark] :is(.theme-toggle,.language-switch select,.language){background:#2a2733;color:#d9d3e6}
+:root[data-theme=dark] .theme-toggle:hover{background:#34303f}
+:root[data-theme=dark] .language-switch:after{color:#a99cbc}
+:root[data-theme=dark] .hero:before{background:radial-gradient(ellipse at 29% 56%,#3a2f5c66,transparent 52%),radial-gradient(ellipse at 75% 55%,#4a2f3a55,transparent 45%)}
+:root[data-theme=dark] h1 span{color:#a796c8}
+:root[data-theme=dark] .primary{background:#ecebf1;color:#1c1a22;box-shadow:none}
+:root[data-theme=dark] .button:hover{box-shadow:0 8px 24px rgba(0,0,0,.4)}
+:root[data-theme=dark] :is(.release,.hero-details){color:#8f889c}
+:root[data-theme=dark] .hero-details>span:nth-child(even){color:#5f5870}
+:root[data-theme=dark] .desktop-preview{background:linear-gradient(125deg,#262a38,#2b2638 45%,#382a2e);box-shadow:0 35px 70px -35px #000a,0 0 0 1px #ffffff14,inset 0 0 0 8px #ffffff08}
+:root[data-theme=dark] .preview-menubar{background:#00000030;border-bottom-color:#ffffff12}
+:root[data-theme=dark] .menu-time{color:#a9a2b6}
+:root[data-theme=dark] .preview-menubar img{filter:invert(.93)}
+:root[data-theme=dark] .ambient-one{background:linear-gradient(25deg,#5a4f8a40,#ffffff10)}
+:root[data-theme=dark] .ambient-two{background:linear-gradient(25deg,#6a4a6a33,#8a5a4a40)}
+:root[data-theme=dark] :is(.note,.ledge-window){background:#ffffff0d}
+:root[data-theme=dark] :is(.note-label,.note small,.mini-widget small,.preview-caption,.pet-hint){color:#a79fb3}
+:root[data-theme=dark] .note-line{background:#ffffff1a}
+:root[data-theme=dark] .hero-cat img{filter:drop-shadow(0 13px 10px #0006)}
+:root[data-theme=dark] .feature{background:linear-gradient(135deg,#ffffff0f,#ffffff05)}
+:root[data-theme=dark] .feature-wide{background:linear-gradient(120deg,#2c2738b0,#2a2540a0)}
+:root[data-theme=dark] .feature-quiet{background:linear-gradient(115deg,#25253ab0,#2e2630b0)}
+:root[data-theme=dark] .feature-quiet:after{color:#a69bbc1f}
+:root[data-theme=dark] .fake-line{background:#ffffff14}
+:root[data-theme=dark] .cats-section{background:linear-gradient(180deg,transparent,#211e2a99,transparent)}
+:root[data-theme=dark] .cat-picture{border-color:#ffffff14}
+:root[data-theme=dark] .peach{background:linear-gradient(140deg,#4a3d33,#3f342d)}
+:root[data-theme=dark] .lilac{background:linear-gradient(140deg,#3b3650,#332f43)}
+:root[data-theme=dark] .blue{background:linear-gradient(140deg,#323a47,#2b323e)}
+:root[data-theme=dark] .rose{background:linear-gradient(140deg,#47353b,#3d2e36)}
+:root[data-theme=dark] .sage{background:linear-gradient(140deg,#343d33,#2d352c)}
+:root[data-theme=dark] .cat-card.active .cat-picture{box-shadow:0 0 0 2px #17161b,0 0 0 3px #9b89c4,0 15px 30px -20px #000}
+:root[data-theme=dark] .scenery-label{background:#1e1c25cc;color:var(--ink)}
+:root[data-theme=dark] .scenery-label>span:first-child{color:#d4a970}
+:root[data-theme=dark] .scene-picker button:hover{background:#26232e}
+:root[data-theme=dark] .scene-picker button.active{background:#332d44;color:#d6cbef}
+:root[data-theme=dark] .privacy-panel{background:#221f2b;box-shadow:inset 0 0 0 1px #ffffff0f}
+:root[data-theme=dark] :is(.footer p,.footer small,.coming-pill){color:#8f889c}
+:root[data-theme=dark] .contact-form{--form-surface:#1f1d26;--form-on-accent:#17161b}
+
