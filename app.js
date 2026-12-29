@@ -223,6 +223,8 @@ const supportTranslations = {
   }
 };
 for (const [locale, fields] of Object.entries(supportTranslations)) Object.assign(translations[locale], fields);
+const storeTranslations = {en:'Coming soon to the',de:'Demnächst im','fr':'Bientôt sur le',es:'Próximamente en el','pt-BR':'Em breve na',nl:'Binnenkort in de'};
+for (const [locale, text] of Object.entries(storeTranslations)) translations[locale].storeSoon = text;
 const supportedLanguages = ['en','de','fr','es','pt-BR','nl'];
 const english = new Map([...document.querySelectorAll('[data-i18n]')].map(el => [el.dataset.i18n, el.innerHTML]));
 let language = 'en';
@@ -289,7 +291,7 @@ function setLanguage(next) {
  if(description) description.content = page === 'privacy' ? (dictionary.privacyLead ?? english.get('privacyLead')) : page === 'support' ? (dictionary.supportLead ?? english.get('supportLead')) : dictionary.metaDescription;
  document.querySelector('meta[property="og:title"]')?.setAttribute('content',document.title);
  document.querySelector('meta[property="og:description"]')?.setAttribute('content',dictionary.metaDescription);
- renderCat();renderScene();
+ renderCat();renderScene();labelTheme();
 }
 languagePicker.addEventListener('change', () => {
  const url = new URL(location.href);
@@ -312,6 +314,35 @@ let petTimer;
 pet?.addEventListener('click', () => {
  clearTimeout(petTimer);pet.classList.remove('petted');void pet.offsetWidth;pet.classList.add('petted');
  petTimer = setTimeout(()=>pet.classList.remove('petted'),1000);
+});
+// Light/dark toggle: remembers the choice; without one, follows the system.
+const themeLabels = {
+ en:['Switch to dark mode','Switch to light mode'],
+ de:['Zum dunklen Modus wechseln','Zum hellen Modus wechseln'],
+ fr:['Passer en mode sombre','Passer en mode clair'],
+ es:['Cambiar a modo oscuro','Cambiar a modo claro'],
+ 'pt-BR':['Mudar para o modo escuro','Mudar para o modo claro'],
+ nl:['Overschakelen naar donkere modus','Overschakelen naar lichte modus']
+};
+const root = document.documentElement;
+const themeButton = document.querySelector('.theme-toggle');
+const systemDark = matchMedia('(prefers-color-scheme: dark)');
+if (!root.dataset.theme) root.dataset.theme = systemDark.matches ? 'dark' : 'light';
+function labelTheme() {
+ themeButton?.setAttribute('aria-label', themeLabels[language][root.dataset.theme === 'dark' ? 1 : 0]);
+}
+function applyTheme(theme) {
+ root.dataset.theme = theme;
+ labelTheme();
+}
+themeButton?.addEventListener('click', () => {
+ const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+ try { localStorage.setItem('theme', next); } catch {}
+ applyTheme(next);
+});
+systemDark.addEventListener('change', () => {
+ try { if (localStorage.getItem('theme')) return; } catch {}
+ applyTheme(systemDark.matches ? 'dark' : 'light');
 });
 window.addEventListener('popstate',()=>setLanguage(preferredLanguage()));
 setLanguage(preferredLanguage());
