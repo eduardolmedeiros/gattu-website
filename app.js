@@ -223,6 +223,8 @@ const supportTranslations = {
   }
 };
 for (const [locale, fields] of Object.entries(supportTranslations)) Object.assign(translations[locale], fields);
+const storeTranslations = {en:'Coming soon to the',de:'Demnächst im','fr':'Bientôt sur le',es:'Próximamente en el','pt-BR':'Em breve na',nl:'Binnenkort in de'};
+for (const [locale, text] of Object.entries(storeTranslations)) translations[locale].storeSoon = text;
 const supportedLanguages = ['en','de','fr','es','pt-BR','nl'];
 const english = new Map([...document.querySelectorAll('[data-i18n]')].map(el => [el.dataset.i18n, el.innerHTML]));
 let language = 'en';
