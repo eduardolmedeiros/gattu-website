@@ -115,6 +115,21 @@ summary{font-size:17px}
 .hero-details:lang(de),.hero-details:lang(fr){font-size:13px} .scenery-frame .scene-tag{top:88px}
 }
 
-/* Narrow screens: the language menu shrinks to a globe button the size of the theme button, as on the viewo,
-   bris and Zelo websites. The text fill hides the name even where a theme or hover rule sets the color. */
-@media(max-width:900px){.language-switch select{width:40px;padding:0;color:transparent;-webkit-text-fill-color:transparent}.language-switch:after{display:none}.language-icon{left:12px}}
+/* Narrow screens, as on the viewo, bris and Zelo websites: the logo and two round buttons (language and theme)
+   sit on the first row, outside the menu, and the menu below shows every link. The text fill hides the language
+   name even where a theme or hover rule sets the color. The header scrolls with the page here, so the logo
+   never sits bare over the content, and main makes room for the second row. */
+@media(max-width:900px){
+.language-switch select{width:40px;padding:0;color:transparent;-webkit-text-fill-color:transparent}
+.language-switch:after{display:none}
+.nav-wrap{position:absolute;top:14px;inset-inline:16px}
+.nav-wrap .nav.glass{height:auto;flex-wrap:wrap;gap:14px 8px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.brand{padding-left:6px}
+.nav-wrap .nav-end{margin-left:auto}
+.nav-wrap .nav-links{order:1;display:flex;width:100%;height:52px;margin-left:0;padding:0 8px;align-items:center;justify-content:space-around;gap:8px;border-radius:20px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,0 8px 36px rgba(62,45,92,.035);-webkit-backdrop-filter:blur(24px) saturate(135%);backdrop-filter:blur(24px) saturate(135%)}
+.nav-wrap .nav-links a{display:block;white-space:nowrap}
+:root[data-theme=dark] .nav-wrap .nav-links{background:rgba(30,28,37,.72);border-color:rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 8px 36px rgba(0,0,0,.25)}
+main{padding-top:32px}
+}
+@media(max-width:800px){main{padding-top:46px}}
+@media(max-width:400px){.nav-wrap .nav-links{font-size:13px}}
