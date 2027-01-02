@@ -133,3 +133,4 @@ main{padding-top:32px}
 }
 @media(max-width:800px){main{padding-top:46px}}
 @media(max-width:400px){.nav-wrap .nav-links{font-size:13px}}
+.document .pular{margin-top:22px}.document .pular a{font-weight:700;text-decoration:underline;text-underline-offset:4px}.document .contato{scroll-margin-top:110px}
